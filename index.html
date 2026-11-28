@@ -1966,31 +1966,30 @@
             </div>
 
             <!-- Tabela Cobrança -->
-            <div class="bg-white rounded-3xl p-5 border border-slate-200 shadow-sm overflow-hidden">
-              <div class="bg-white rounded-3xl p-4 sm:p-5 border border-slate-200 shadow-sm overflow-hidden">
-                <!-- Dica de Rolagem Mobile -->
-                <div class="sm:hidden text-[10px] text-slate-400 flex items-center space-x-1 mb-2">
-                  <i data-lucide="move-horizontal" class="w-3 h-3 text-slate-400 shrink-0"></i>
-                  <span>Deslize a tabela para o lado para ver valores e ações</span>
-                </div>
-                <div class="overflow-x-auto">
-                  <table class="w-full text-left text-xs min-w-[680px]">
-                    <thead class="bg-slate-50 text-slate-400 uppercase border-b border-slate-100">
-                      <tr>
-                        <th class="py-3 px-3 whitespace-nowrap">Data / ID</th>
-                        <th class="py-3 px-3 whitespace-nowrap min-w-[130px]">Cliente</th>
-                        <th class="py-3 px-3 whitespace-nowrap">Origem</th>
-                        <th class="py-3 px-3 whitespace-nowrap">Condição</th>
-                        <th class="py-3 px-3 whitespace-nowrap text-right">Total</th>
-                        <th class="py-3 px-3 text-rose-600 font-bold whitespace-nowrap text-right">Saldo Devedor</th>
-                        <th class="py-3 px-3 whitespace-nowrap text-center">Status</th>
-                        <th class="py-3 px-3 text-right whitespace-nowrap">Ação</th>
-                      </tr>
-                    </thead>
-                      <tbody id="tabelaCobranca" class="divide-y divide-slate-100"></tbody>
-                    </table>
-                </div>
+            <div class="bg-white rounded-3xl p-4 sm:p-5 border border-slate-200 shadow-sm overflow-hidden">
+              <!-- Dica de Rolagem Mobile -->
+              <div class="sm:hidden text-[10px] text-slate-400 flex items-center space-x-1 mb-2">
+                <i data-lucide="move-horizontal" class="w-3 h-3 text-slate-400 shrink-0"></i>
+                <span>Deslize a tabela para o lado para ver valores e ações</span>
               </div>
+              <div class="overflow-x-auto">
+                <table class="w-full text-left text-xs min-w-[680px]">
+                  <thead class="bg-slate-50 text-slate-400 uppercase border-b border-slate-100">
+                    <tr>
+                      <th class="py-3 px-3 whitespace-nowrap">Data / ID</th>
+                      <th class="py-3 px-3 whitespace-nowrap min-w-[130px]">Cliente</th>
+                      <th class="py-3 px-3 whitespace-nowrap">Origem</th>
+                      <th class="py-3 px-3 whitespace-nowrap">Condição</th>
+                      <th class="py-3 px-3 whitespace-nowrap text-right">Total</th>
+                      <th class="py-3 px-3 text-rose-600 font-bold whitespace-nowrap text-right">Saldo Devedor</th>
+                      <th class="py-3 px-3 whitespace-nowrap text-center">Status</th>
+                      <th class="py-3 px-3 text-right whitespace-nowrap">Ação</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tabelaCobranca" class="divide-y divide-slate-100"></tbody>
+                </table>
+              </div>
+            </div>
           </section>
 
           <!-- ===================================================================== -->
@@ -2457,9 +2456,7 @@
         <div id="modalCheckoutCliente" role="dialog" aria-modal="true" aria-labelledby="checkoutTitulo"
           class="fixed inset-0 z-50 bg-slate-900/70 backdrop-blur-sm hidden items-start sm:items-center justify-center p-3 sm:p-4 overflow-y-auto">
           <div
-            class="bg-white rounded-3xl shadow-2xl max-w-lg w-full p-5 sm:p-6 my-auto border border-slate-100 space-y-4">
-            <div
-              class="bg-white rounded-3xl shadow-2xl max-w-lg w-full p-4 sm:p-6 my-auto border border-slate-100 space-y-4">
+            class="bg-white rounded-3xl shadow-2xl max-w-lg w-full p-4 sm:p-6 my-auto border border-slate-100 space-y-4">
               <div class="flex items-center justify-between pb-3 border-b border-slate-100">
                 <div>
                   <h3 id="checkoutTitulo" class="text-lg font-black text-slate-900">Finalizar Pedido Online</h3>
@@ -2584,15 +2581,15 @@
                   <span class="text-[10px] text-slate-400 uppercase block">Total a Pagar</span>
                   <span id="checkoutTotalFinalDisplay" class="text-xl font-black text-slate-900">R$ 0,00</span>
                 </div>
-                <button onclick="concluirPedidoOnlineWhatsApp()" <button id="btnConcluirPedidoWhatsApp"
+                <button type="button" id="btnConcluirPedidoWhatsApp"
                   onclick="concluirPedidoOnlineWhatsApp()"
                   class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-5 py-3 rounded-2xl text-xs flex items-center space-x-2 shadow-lg shadow-emerald-500/25 active:scale-95 transition">
                   <i data-lucide="send" class="w-4 h-4"></i>
                   <span>Enviar Pedido no WhatsApp</span>
                 </button>
               </div>
-            </div>
           </div>
+        </div>
 
           <!-- ========================================================================= -->
           <!-- MODAL: POLÍTICA DE PRIVACIDADE & TERMOS LGPD -->
@@ -2951,9 +2948,8 @@
                       class="w-full bg-slate-100 border border-slate-200 rounded-xl px-3 py-2 text-xs font-mono font-bold text-slate-500 cursor-not-allowed">
                   </div>
                   <div>
-                    <label class="block font-bold text-slate-500 uppercase tracking-wider mb-1">Senha de Acesso
-                      *</label>
-                    <input type="text" id="editLojaSenha" required placeholder="Ex: 123456"
+                    <label class="block font-bold text-slate-500 uppercase tracking-wider mb-1">Nova Senha (Opcional)</label>
+                    <input type="password" id="editLojaSenha" placeholder="Manter senha atual"
                       class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs font-mono font-bold text-slate-900">
                   </div>
                 </div>
@@ -3329,6 +3325,7 @@
               </div>
 
               <form id="formDespesa" onsubmit="salvarDespesaSubmit(event)" class="space-y-3 text-xs">
+                <input type="hidden" id="despId">
                 <div>
                   <label class="block font-bold text-slate-500 uppercase tracking-wider mb-1">Descrição da Despesa
                     *</label>
@@ -3502,31 +3499,29 @@
                       class="text-[10px] font-bold text-slate-500 bg-slate-100 px-2 py-0.5 rounded-full">0 itens</span>
                   </div>
 
-                  <div class="border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
-                    <table class="w-full text-left text-xs">
-                      <!-- Dica de Rolagem Mobile -->
-                      <div class="sm:hidden text-[10px] text-slate-400 flex items-center space-x-1 mb-1.5">
-                        <i data-lucide="move-horizontal" class="w-3 h-3 text-slate-400 shrink-0"></i>
-                        <span>Deslize a tabela para o lado para ver todos os valores</span>
-                      </div>
-
-                      <div class="border border-slate-200 rounded-2xl overflow-x-auto shadow-sm">
-                        <table class="w-full text-left text-xs min-w-[500px]">
-                          <thead
-                            class="bg-slate-50 text-slate-500 uppercase text-[10px] font-bold border-b border-slate-200">
-                            <tr>
-                              <th class="py-2.5 px-3 min-w-[140px] whitespace-nowrap">Produto</th>
-                              <th class="py-2.5 px-2 text-center whitespace-nowrap">Qtd</th>
-                              <th class="py-2.5 px-2 text-right whitespace-nowrap">Preço</th>
-                              <th class="py-2.5 px-2 text-right whitespace-nowrap">Desconto</th>
-                              <th class="py-2.5 px-2 text-right whitespace-nowrap">Preço Final</th>
-                              <th class="py-2.5 px-3 text-right whitespace-nowrap">Subtotal</th>
-                            </tr>
-                          </thead>
-                          <tbody id="tabelaDetalhesItens" class="divide-y divide-slate-100 bg-white"></tbody>
-                        </table>
-                      </div>
+                  <!-- Dica de Rolagem Mobile -->
+                  <div class="sm:hidden text-[10px] text-slate-400 flex items-center space-x-1 mb-1.5">
+                    <i data-lucide="move-horizontal" class="w-3 h-3 text-slate-400 shrink-0"></i>
+                    <span>Deslize a tabela para o lado para ver todos os valores</span>
                   </div>
+
+                  <div class="border border-slate-200 rounded-2xl overflow-x-auto shadow-sm">
+                    <table class="w-full text-left text-xs min-w-[500px]">
+                      <thead
+                        class="bg-slate-50 text-slate-500 uppercase text-[10px] font-bold border-b border-slate-200">
+                        <tr>
+                          <th class="py-2.5 px-3 min-w-[140px] whitespace-nowrap">Produto</th>
+                          <th class="py-2.5 px-2 text-center whitespace-nowrap">Qtd</th>
+                          <th class="py-2.5 px-2 text-right whitespace-nowrap">Preço</th>
+                          <th class="py-2.5 px-2 text-right whitespace-nowrap">Desconto</th>
+                          <th class="py-2.5 px-2 text-right whitespace-nowrap">Preço Final</th>
+                          <th class="py-2.5 px-3 text-right whitespace-nowrap">Subtotal</th>
+                        </tr>
+                      </thead>
+                      <tbody id="tabelaDetalhesItens" class="divide-y divide-slate-100 bg-white"></tbody>
+                    </table>
+                  </div>
+                </div>
 
                   <!-- Caixa de Auditoria de Cancelamento (se cancelada) -->
                   <div id="boxCancelamentoDetalhe"
@@ -4125,7 +4120,8 @@
                         telefone: c.telefone || '',
                         endereco: c.endereco || '',
                         documento: c.documento || '',
-                        observacoes: c.observacoes || ''
+                        observacoes: c.observacoes || '',
+                        historicoPreferencias: c.observacoes || ''
                       }));
 
                       const vendasFormatadas = (rVendas.data || []).map(v => ({
@@ -4317,7 +4313,6 @@
                         lucro_item: Number(it.lucroItem) || 0
                       }));
 
-                      // Se for pedido online pendente de aprovação, utiliza RPC SECURITY DEFINER com recálculo canônico no servidor
                       if (statusPedidoNorm === 'Pendente') {
                         const { data, error } = await this.supabase.rpc('criar_pedido_online', {
                           p_loja_id: lojaId,
@@ -4336,6 +4331,15 @@
                         });
                         if (error) throw error;
                         return data || { status: 'sucesso', id: v.id };
+                      } else if (statusPedidoNorm === 'Orçamento') {
+                        // Orçamento / Pedido em aberto no balcão: salva via RLS autenticado sem baixar estoque
+                        const { error: errV } = await this.supabase.from('vendas').upsert(vendaPayload);
+                        if (errV) throw errV;
+                        if (itensPayload.length > 0) {
+                          const { error: errIt } = await this.supabase.from('itens_venda').upsert(itensPayload, { onConflict: 'id_item' });
+                          if (errIt) throw errIt;
+                        }
+                        return { status: 'sucesso', id: v.id };
                       } else {
                         // Venda PDV ou Aprovada: insere e baixa estoque atomicamente via procedure
                         const { data, error } = await this.supabase.rpc('registrar_venda_completa', {
@@ -4470,6 +4474,9 @@
 
                     // 11. CLIENTES
                     async salvarCliente(lojaId, c) {
+                      const obsFinal = (c.historicoPreferencias !== undefined && c.historicoPreferencias !== '')
+                        ? c.historicoPreferencias
+                        : (c.observacoes || '');
                       const payload = {
                         id: c.id,
                         loja_id: lojaId,
@@ -4477,7 +4484,7 @@
                         telefone: c.telefone || '',
                         endereco: c.endereco || '',
                         documento: c.documento || '',
-                        observacoes: c.observacoes || ''
+                        observacoes: obsFinal
                       };
                       const { error } = await this.supabase.from('clientes').upsert(payload);
                       if (error) throw error;
@@ -4674,7 +4681,7 @@
                         return pubData ? pubData.publicUrl : '';
                       } catch (errStorage) {
                         console.error('Falha no upload para Supabase Storage:', errStorage);
-                        return '';
+                        throw new Error('Falha ao enviar imagem para o servidor: ' + (errStorage?.message || 'verifique sua sessão e tente novamente.'));
                       }
                     },
 
@@ -5522,12 +5529,10 @@
                     if (isMaster && !ESTADO.lojaAtivaId) {
                       // PERFIL MASTER
                       desktopHtml = `
-          <button onclick="navegar('master')" id="nav-desktop-master" class="nav-item-desktop w-full flex items-center space-x-3 px-3.5 py-2.5 rounded-xl font-medium text-sm transition bg-blue-600 text-white">
           <button onclick="navegar('master')" id="nav-desktop-master" class="nav-item-desktop nav-item-menu w-full flex items-center space-x-3 px-3.5 py-2.5 rounded-xl font-medium text-sm nav-item-ativo">
             <i data-lucide="shield" class="w-4 h-4"></i>
             <span>Gerenciar Lojas</span>
           </button>
-          <button onclick="navegar('config')" id="nav-desktop-config" class="nav-item-desktop w-full flex items-center space-x-3 px-3.5 py-2.5 rounded-xl font-medium text-sm transition text-slate-300 hover:bg-slate-800">
           <button onclick="navegar('config')" id="nav-desktop-config" class="nav-item-desktop nav-item-menu w-full flex items-center space-x-3 px-3.5 py-2.5 rounded-xl font-medium text-sm">
             <i data-lucide="cloud" class="w-4 h-4"></i>
             <span>Nuvem & Backup</span>
@@ -5535,12 +5540,10 @@
         `;
 
                       mobileDrawerHtml = `
-          <button onclick="navegar('master')" id="nav-mob-master" class="w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl font-bold text-xs bg-blue-600 text-white">
           <button onclick="navegar('master')" id="nav-mob-master" class="nav-item-mob nav-item-menu w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl font-bold text-xs nav-item-ativo">
             <i data-lucide="shield" class="w-4 h-4"></i>
             <span>Gerenciar Lojas</span>
           </button>
-          <button onclick="navegar('config')" id="nav-mob-config" class="w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl font-semibold text-xs text-slate-300 hover:bg-slate-800">
           <button onclick="navegar('config')" id="nav-mob-config" class="nav-item-mob nav-item-menu w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl font-semibold text-xs">
             <i data-lucide="cloud" class="w-4 h-4"></i>
             <span>Nuvem & Backup</span>
@@ -5548,22 +5551,18 @@
         `;
 
                       bottomNavHtml = `
-          <button onclick="navegar('master')" class="flex flex-col items-center justify-center py-1 px-3 text-blue-400 font-bold text-[10px]">
           <button onclick="navegar('master')" data-nav="master" class="nav-bottom-btn flex flex-col items-center justify-center py-1 px-3 text-[10px] font-bold ativo">
             <i data-lucide="shield" class="w-4 h-4 mb-0.5"></i>
             <span>Lojas</span>
           </button>
-          <button onclick="sincronizarLojasMasterDrive()" class="flex flex-col items-center justify-center py-1 px-3 text-slate-400 hover:text-white font-medium text-[10px]">
           <button onclick="sincronizarLojasMasterDrive()" class="nav-bottom-btn flex flex-col items-center justify-center py-1 px-3 text-[10px] font-medium">
             <i data-lucide="refresh-cw" class="w-4 h-4 mb-0.5"></i>
             <span>Sincronizar</span>
           </button>
-          <button onclick="navegar('config')" class="flex flex-col items-center justify-center py-1 px-3 text-slate-400 hover:text-white font-medium text-[10px]">
           <button onclick="navegar('config')" data-nav="config" class="nav-bottom-btn flex flex-col items-center justify-center py-1 px-3 text-[10px] font-medium">
             <i data-lucide="cloud" class="w-4 h-4 mb-0.5"></i>
             <span>Drive</span>
           </button>
-          <button onclick="fazerLogout()" class="flex flex-col items-center justify-center py-1 px-3 text-rose-400 font-medium text-[10px]">
           <button onclick="fazerLogout()" class="nav-bottom-btn flex flex-col items-center justify-center py-1 px-3 text-rose-400 hover:text-rose-300 font-medium text-[10px]">
             <i data-lucide="log-out" class="w-4 h-4 mb-0.5"></i>
             <span>Sair</span>
@@ -5572,49 +5571,40 @@
                     } else {
                       // PERFIL LOJISTA (OU MASTER OPERANDO UMA LOJA)
                       desktopHtml = btnVoltarMaster + `
-          <button onclick="navegar('dashboard')" id="nav-desktop-dashboard" class="nav-item-desktop w-full flex items-center space-x-3 px-3.5 py-2.5 rounded-xl font-medium text-sm transition bg-blue-600 text-white">
           <button onclick="navegar('dashboard')" id="nav-desktop-dashboard" class="nav-item-desktop nav-item-menu w-full flex items-center space-x-3 px-3.5 py-2.5 rounded-xl font-medium text-sm nav-item-ativo">
             <i data-lucide="bar-chart-3" class="w-4 h-4"></i>
             <span>Dashboard</span>
           </button>
-          <button onclick="navegar('loja-online')" id="nav-desktop-loja-online" class="nav-item-desktop w-full flex items-center space-x-3 px-3.5 py-2.5 rounded-xl font-medium text-sm transition text-amber-300 hover:bg-slate-800">
           <button onclick="navegar('loja-online')" id="nav-desktop-loja-online" class="nav-item-desktop nav-item-menu w-full flex items-center space-x-3 px-3.5 py-2.5 rounded-xl font-medium text-sm">
             <i data-lucide="palette" class="w-4 h-4 text-amber-400"></i>
             <span>Loja Online & Marca</span>
           </button>
-          <button onclick="navegar('pdv')" id="nav-desktop-pdv" class="nav-item-desktop w-full flex items-center space-x-3 px-3.5 py-2.5 rounded-xl font-medium text-sm transition text-slate-300 hover:bg-slate-800">
           <button onclick="navegar('pdv')" id="nav-desktop-pdv" class="nav-item-desktop nav-item-menu w-full flex items-center space-x-3 px-3.5 py-2.5 rounded-xl font-medium text-sm">
             <i data-lucide="shopping-cart" class="w-4 h-4"></i>
             <span>PDV / Caixa</span>
           </button>
-          <button onclick="navegar('cobranca')" id="nav-desktop-cobranca" class="nav-item-desktop w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl font-medium text-sm transition text-slate-300 hover:bg-slate-800">
           <button onclick="navegar('cobranca')" id="nav-desktop-cobranca" class="nav-item-desktop nav-item-menu w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl font-medium text-sm">
             <div class="flex items-center space-x-3">
               <i data-lucide="wallet" class="w-4 h-4 text-emerald-400"></i>
               <span>Vendas & Cobrança</span>
             </div>
           </button>
-          <button onclick="navegar('pedidos')" id="nav-desktop-pedidos" class="nav-item-desktop w-full flex items-center space-x-3 px-3.5 py-2.5 rounded-xl font-medium text-sm transition text-slate-300 hover:bg-slate-800">
           <button onclick="navegar('pedidos')" id="nav-desktop-pedidos" class="nav-item-desktop nav-item-menu w-full flex items-center space-x-3 px-3.5 py-2.5 rounded-xl font-medium text-sm">
             <i data-lucide="clipboard-list" class="w-4 h-4"></i>
             <span>Pedidos</span>
           </button>
-          <button onclick="navegar('produtos')" id="nav-desktop-produtos" class="nav-item-desktop w-full flex items-center space-x-3 px-3.5 py-2.5 rounded-xl font-medium text-sm transition text-slate-300 hover:bg-slate-800">
           <button onclick="navegar('produtos')" id="nav-desktop-produtos" class="nav-item-desktop nav-item-menu w-full flex items-center space-x-3 px-3.5 py-2.5 rounded-xl font-medium text-sm">
             <i data-lucide="package" class="w-4 h-4"></i>
             <span>Estoque</span>
           </button>
-          <button onclick="navegar('clientes')" id="nav-desktop-clientes" class="nav-item-desktop w-full flex items-center space-x-3 px-3.5 py-2.5 rounded-xl font-medium text-sm transition text-slate-300 hover:bg-slate-800">
           <button onclick="navegar('clientes')" id="nav-desktop-clientes" class="nav-item-desktop nav-item-menu w-full flex items-center space-x-3 px-3.5 py-2.5 rounded-xl font-medium text-sm">
             <i data-lucide="users" class="w-4 h-4"></i>
             <span>Clientes</span>
           </button>
-          <button onclick="navegar('despesas')" id="nav-desktop-despesas" class="nav-item-desktop w-full flex items-center space-x-3 px-3.5 py-2.5 rounded-xl font-medium text-sm transition text-slate-300 hover:bg-slate-800">
           <button onclick="navegar('despesas')" id="nav-desktop-despesas" class="nav-item-desktop nav-item-menu w-full flex items-center space-x-3 px-3.5 py-2.5 rounded-xl font-medium text-sm">
             <i data-lucide="receipt" class="w-4 h-4 text-rose-400"></i>
             <span>Despesas & Custos</span>
           </button>
-          <button onclick="navegar('config')" id="nav-desktop-config" class="nav-item-desktop w-full flex items-center space-x-3 px-3.5 py-2.5 rounded-xl font-medium text-sm transition text-slate-300 hover:bg-slate-800">
           <button onclick="navegar('config')" id="nav-desktop-config" class="nav-item-desktop nav-item-menu w-full flex items-center space-x-3 px-3.5 py-2.5 rounded-xl font-medium text-sm">
             <i data-lucide="settings" class="w-4 h-4"></i>
             <span>Configurações & Drive</span>
@@ -5622,47 +5612,38 @@
         `;
 
                       mobileDrawerHtml = btnVoltarMaster + `
-          <button onclick="navegar('dashboard')" id="nav-mob-dashboard" class="w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl font-bold text-xs bg-blue-600 text-white">
           <button onclick="navegar('dashboard')" id="nav-mob-dashboard" class="nav-item-mob nav-item-menu w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl font-bold text-xs nav-item-ativo">
             <i data-lucide="bar-chart-3" class="w-4 h-4"></i>
             <span>Dashboard</span>
           </button>
-          <button onclick="navegar('loja-online')" id="nav-mob-loja-online" class="w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl font-medium text-xs text-amber-300 hover:bg-slate-800">
           <button onclick="navegar('loja-online')" id="nav-mob-loja-online" class="nav-item-mob nav-item-menu w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl font-medium text-xs">
             <i data-lucide="palette" class="w-4 h-4 text-amber-400"></i>
             <span>Loja Online & Marca</span>
           </button>
-          <button onclick="navegar('pdv')" id="nav-mob-pdv" class="w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl font-medium text-xs text-slate-300 hover:bg-slate-800">
           <button onclick="navegar('pdv')" id="nav-mob-pdv" class="nav-item-mob nav-item-menu w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl font-medium text-xs">
             <i data-lucide="shopping-cart" class="w-4 h-4"></i>
             <span>PDV / Caixa</span>
           </button>
-          <button onclick="navegar('cobranca')" id="nav-mob-cobranca" class="w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl font-medium text-xs text-slate-300 hover:bg-slate-800">
           <button onclick="navegar('cobranca')" id="nav-mob-cobranca" class="nav-item-mob nav-item-menu w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl font-medium text-xs">
             <i data-lucide="wallet" class="w-4 h-4 text-emerald-400"></i>
             <span>Vendas & Cobrança</span>
           </button>
-          <button onclick="navegar('pedidos')" id="nav-mob-pedidos" class="w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl font-medium text-xs text-slate-300 hover:bg-slate-800">
           <button onclick="navegar('pedidos')" id="nav-mob-pedidos" class="nav-item-mob nav-item-menu w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl font-medium text-xs">
             <i data-lucide="clipboard-list" class="w-4 h-4"></i>
             <span>Pedidos</span>
           </button>
-          <button onclick="navegar('produtos')" id="nav-mob-produtos" class="w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl font-medium text-xs text-slate-300 hover:bg-slate-800">
           <button onclick="navegar('produtos')" id="nav-mob-produtos" class="nav-item-mob nav-item-menu w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl font-medium text-xs">
             <i data-lucide="package" class="w-4 h-4"></i>
             <span>Estoque</span>
           </button>
-          <button onclick="navegar('clientes')" id="nav-mob-clientes" class="w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl font-medium text-xs text-slate-300 hover:bg-slate-800">
           <button onclick="navegar('clientes')" id="nav-mob-clientes" class="nav-item-mob nav-item-menu w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl font-medium text-xs">
             <i data-lucide="users" class="w-4 h-4"></i>
             <span>Clientes</span>
           </button>
-          <button onclick="navegar('despesas')" id="nav-mob-despesas" class="w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl font-medium text-xs text-slate-300 hover:bg-slate-800">
           <button onclick="navegar('despesas')" id="nav-mob-despesas" class="nav-item-mob nav-item-menu w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl font-medium text-xs">
             <i data-lucide="receipt" class="w-4 h-4 text-rose-400"></i>
             <span>Despesas & Custos</span>
           </button>
-          <button onclick="navegar('config')" id="nav-mob-config" class="w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl font-medium text-xs text-slate-300 hover:bg-slate-800">
           <button onclick="navegar('config')" id="nav-mob-config" class="nav-item-mob nav-item-menu w-full flex items-center space-x-3 px-3 py-2.5 rounded-xl font-medium text-xs">
             <i data-lucide="settings" class="w-4 h-4"></i>
             <span>Configurações & Drive</span>
@@ -5670,27 +5651,22 @@
         `;
 
                       bottomNavHtml = `
-          <button onclick="navegar('dashboard')" class="flex flex-col items-center justify-center py-1 px-2.5 text-blue-400 font-bold text-[10px]">
           <button onclick="navegar('dashboard')" data-nav="dashboard" class="nav-bottom-btn flex flex-col items-center justify-center py-1 px-2.5 text-[10px] font-bold ativo">
             <i data-lucide="bar-chart-3" class="w-4 h-4 mb-0.5"></i>
             <span>Início</span>
           </button>
-          <button onclick="navegar('pdv')" class="flex flex-col items-center justify-center py-1 px-2.5 text-slate-400 hover:text-white font-medium text-[10px]">
           <button onclick="navegar('pdv')" data-nav="pdv" class="nav-bottom-btn flex flex-col items-center justify-center py-1 px-2.5 text-[10px] font-medium">
             <i data-lucide="shopping-cart" class="w-4 h-4 mb-0.5"></i>
             <span>PDV</span>
           </button>
-          <button onclick="navegar('cobranca')" class="flex flex-col items-center justify-center py-1 px-2.5 text-slate-400 hover:text-white font-medium text-[10px]">
           <button onclick="navegar('cobranca')" data-nav="cobranca" class="nav-bottom-btn flex flex-col items-center justify-center py-1 px-2.5 text-[10px] font-medium">
             <i data-lucide="wallet" class="w-4 h-4 mb-0.5"></i>
             <span>Vendas</span>
           </button>
-          <button onclick="navegar('produtos')" class="flex flex-col items-center justify-center py-1 px-2.5 text-slate-400 hover:text-white font-medium text-[10px]">
           <button onclick="navegar('produtos')" data-nav="produtos" class="nav-bottom-btn flex flex-col items-center justify-center py-1 px-2.5 text-[10px] font-medium">
             <i data-lucide="package" class="w-4 h-4 mb-0.5"></i>
             <span>Estoque</span>
           </button>
-          <button onclick="abrirMenuMobile()" class="flex flex-col items-center justify-center py-1 px-2.5 text-slate-400 hover:text-white font-medium text-[10px]">
           <button onclick="abrirMenuMobile()" class="nav-bottom-btn flex flex-col items-center justify-center py-1 px-2.5 text-[10px] font-medium">
             <i data-lucide="menu" class="w-4 h-4 mb-0.5"></i>
             <span>Menu</span>
@@ -6233,7 +6209,6 @@
 
                         lojasFiltradas.forEach(l => {
                           const tr = document.createElement('tr');
-                          tr.className = 'hover:bg-slate-50';
                           tr.className = 'hover:bg-slate-50 whitespace-nowrap';
                           const ativa = l.status === 'Ativa';
                           const resumo = resumoPorLoja[l.id] || { fatLoja: 0, devLoja: 0, prodLoja: 0 };
@@ -6278,12 +6253,12 @@
               class="bg-indigo-50 hover:bg-indigo-100 text-indigo-700 font-bold px-2.5 py-1 rounded-lg text-xs inline-flex items-center active:scale-95 transition">
               Acessar
             </button>
-            <button onclick="alternarStatusLojaMaster('${l.id}')"
-              class="text-xs ${ativa ? 'text-amber-600 hover:text-amber-700' : 'text-emerald-600 hover:text-emerald-700'} font-bold hover:underline px-1">
+            <button onclick="alternarStatusLojaMaster('${idParaAcao}')"
+              class="text-xs ${ativa ? 'text-amber-600 hover:text-amber-700' : 'text-emerald-600 hover:text-emerald-700'} font-bold hover:underline px-1 cursor-pointer">
               ${ativa ? 'Bloquear' : 'Ativar'}
             </button>
-            <button onclick="excluirLojaMaster('${l.id}')"
-              class="text-xs text-rose-500 hover:text-rose-700 font-bold hover:underline px-1">
+            <button onclick="excluirLojaMaster('${idParaAcao}')"
+              class="text-xs text-rose-500 hover:text-rose-700 font-bold hover:underline px-1 cursor-pointer">
               Excluir
             </button>
           </td>
@@ -6322,20 +6297,23 @@
                         let sheetIdGerado = 'DEDICADA-' + novoId;
 
                         // Cria a loja no Supabase (PostgreSQL)
+                        let resCriar = null;
                         try {
-                          await DatabaseAdapter.criarLoja({ id: novoId, nomeLoja: nome, nomeResponsavel: resp, login: login, senha: senha, whatsapp: zap });
+                          resCriar = await DatabaseAdapter.criarLoja({ id: novoId, nomeLoja: nome, nomeResponsavel: resp, login: login, senha: senha, whatsapp: zap });
                         } catch (errSupa) {
                           console.error('Erro ao criar loja no Supabase:', errSupa);
                           Swal.fire('Erro', 'Não foi possível cadastrar a loja no Supabase: ' + errSupa.message, 'error');
                           return;
                         }
+                        const idFinal = (resCriar && resCriar.lojaId) ? resCriar.lojaId : novoId;
+                        sheetIdGerado = 'DEDICADA-' + idFinal;
 
                         const novaLoja = {
-                          id: novoId,
+                          id: idFinal,
                           nomeLoja: nome,
                           nomeResponsavel: resp,
                           login: login,
-                          senha: senha,
+                          senha: '',
                           whatsapp: zap,
                           slogan: 'Bem-vindo à nossa loja online!',
                           corPrimaria: '#2563EB',
@@ -6361,7 +6339,7 @@
                         Swal.fire({
                           icon: 'success',
                           title: 'Loja Criada!',
-                          html: `A loja <b>"${nome}"</b> foi criada com sucesso!<br><br><b>Banco Dedicado:</b><br><code class="text-xs bg-slate-100 p-1 rounded">${sheetIdGerado}</code>`
+                          html: `A loja <b>"${escapeHtml(nome)}"</b> foi criada com sucesso!<br><br><b>Identificador:</b><br><code class="text-xs bg-slate-100 p-1 rounded">${escapeHtml(idFinal)}</code>`
                         });
                       }
 
@@ -6388,7 +6366,7 @@
                         }
                       }
 
-    function alternarStatusLojaMaster(lojaId) {
+    async function alternarStatusLojaMaster(lojaId) {
                         const idDecodificado = decodeURIComponent(lojaId || '').trim();
                         const db = getDB();
                         const targetId = idDecodificado.toLowerCase();
@@ -6396,12 +6374,15 @@
                           String(l.id || '').trim().toLowerCase() === targetId ||
                           String(l.login || '').trim().toLowerCase() === targetId
                         );
-                        if (loja) {
-                          loja.status = loja.status === 'Ativa' ? 'Bloqueada' : 'Ativa';
+                        if (!loja) return;
+                        const novoStatus = loja.status === 'Ativa' ? 'Bloqueada' : 'Ativa';
+                        try {
+                          await DatabaseAdapter.atualizarLojaMaster(loja.id, { status: novoStatus });
+                          loja.status = novoStatus;
                           saveDB(db);
                           renderizarPainelMaster();
-
-                          DatabaseAdapter.atualizarLojaMaster(loja.id, { status: loja.status }).catch(e => console.warn(e));
+                        } catch (e) {
+                          Swal.fire('Erro ao Alterar Status', e?.message || 'Não foi possível atualizar o status da loja no servidor.', 'error');
                         }
                       }
 
@@ -6415,7 +6396,7 @@
                           confirmButtonColor: '#ef4444',
                           confirmButtonText: 'Sim, excluir loja',
                           cancelButtonText: 'Cancelar'
-                        }).then(r => {
+                        }).then(async r => {
                           if (r.isConfirmed) {
                             const db = getDB();
                             const targetId = idDecodificado.toLowerCase();
@@ -6424,12 +6405,15 @@
                               String(l.login || '').trim().toLowerCase() === targetId
                             );
                             const realId = loja ? loja.id : idDecodificado;
-                            db.lojas = (db.lojas || []).filter(l => l.id !== realId);
-                            saveDB(db);
-                            renderizarPainelMaster();
-
-                            DatabaseAdapter.excluirLoja(realId).catch(e => console.warn(e));
-                            Swal.fire('Excluída!', 'Loja removida.', 'success');
+                            try {
+                              await DatabaseAdapter.excluirLoja(realId);
+                              db.lojas = (db.lojas || []).filter(l => l.id !== realId);
+                              saveDB(db);
+                              renderizarPainelMaster();
+                              Swal.fire('Excluída!', 'Loja removida com segurança.', 'success');
+                            } catch (e) {
+                              Swal.fire('Erro ao Excluir', e?.message || 'Não foi possível excluir a loja no servidor.', 'error');
+                            }
                           }
                         });
                       }
@@ -6591,7 +6575,7 @@
                         const icone = document.getElementById('vLojaIconeOlho');
 
                         if (ESTADO.senhaMasterVisivel) {
-                          if (elSenha) elSenha.textContent = loja.senha || '(Sem senha)';
+                          if (elSenha) elSenha.textContent = '🔒 Criptografada (SHA-256)';
                           if (icone) icone.setAttribute('data-lucide', 'eye-off');
                         } else {
                           if (elSenha) elSenha.textContent = '••••••••';
@@ -6653,7 +6637,7 @@
                         document.getElementById('editLojaNome').value = loja.nomeLoja || '';
                         document.getElementById('editLojaResponsavel').value = loja.nomeResponsavel || '';
                         document.getElementById('editLojaLogin').value = loja.login || '';
-                        document.getElementById('editLojaSenha').value = loja.senha || '';
+                        document.getElementById('editLojaSenha').value = '';
                         document.getElementById('editLojaWhatsApp').value = loja.whatsapp || '';
                         document.getElementById('editLojaStatus').value = loja.status || 'Ativa';
 
@@ -6683,10 +6667,6 @@
                           Swal.fire('Nome Obrigatório', 'Informe o nome da loja.', 'warning');
                           return;
                         }
-                        if (!senha) {
-                          Swal.fire('Senha Obrigatória', 'A loja deve possuir uma senha de acesso.', 'warning');
-                          return;
-                        }
 
                         const db = getDB();
                         const lIdx = db.lojas.findIndex(l => l.id === id);
@@ -6695,27 +6675,34 @@
                           return;
                         }
 
-                        // Atualiza dados locais
+                        const payloadUpdate = {
+                          nomeLoja: nome,
+                          nomeResponsavel: resp,
+                          whatsapp: zap,
+                          status: status
+                        };
+                        if (senha && !senha.includes('••••')) {
+                          payloadUpdate.senha = senha;
+                        }
+
+                        // Sincroniza com segurança no Supabase (Edge Function master-admin com JWT Master)
+                        try {
+                          await DatabaseAdapter.atualizarLojaMaster(id, payloadUpdate);
+                        } catch (err) {
+                          Swal.fire('Erro ao Atualizar Loja', err?.message || 'Não foi possível salvar as alterações no servidor. Verifique sua sessão Master.', 'error');
+                          return;
+                        }
+
+                        // Atualiza cache local somente após confirmação do servidor
                         db.lojas[lIdx].nomeLoja = nome;
                         db.lojas[lIdx].nomeResponsavel = resp;
-                        db.lojas[lIdx].senha = senha;
                         db.lojas[lIdx].whatsapp = zap;
                         db.lojas[lIdx].status = status;
                         saveDB(db);
 
-                        // Se estiver operando nessa loja no momento, atualiza a interface
                         if (ESTADO.lojaAtivaId === id) {
                           configurarInterfaceLojista();
                         }
-
-                        // Sincroniza com o Supabase (PostgreSQL)
-                        DatabaseAdapter.atualizarLojaMaster(id, {
-                          nomeLoja: nome,
-                          nomeResponsavel: resp,
-                          senha: senha,
-                          whatsapp: zap,
-                          status: status
-                        }).catch(err => console.warn('Aviso ao sincronizar edição:', err));
 
                         fecharModalEditarLojaMaster();
                         renderizarPainelMaster();
@@ -6723,7 +6710,7 @@
                         Swal.fire({
                           icon: 'success',
                           title: 'Loja Atualizada!',
-                          html: `As informações de <b>"${nome}"</b> foram salvas com sucesso.`,
+                          html: `As informações de <b>"${escapeHtml(nome)}"</b> foram salvas com sucesso.`,
                           timer: 1800,
                           showConfirmButton: false
                         });
@@ -8516,6 +8503,91 @@
             <p class="text-[11px] text-slate-400 max-w-xs mt-1">Conforme você realizar vendas no PDV ou pela Loja Online, o ranking dos mais vendidos aparecerá aqui.</p>
           </div>
         `;
+                                x: {
+                                  grid: {
+                                    display: false
+                                  },
+                                  ticks: {
+                                    font: { size: 10, weight: '600' },
+                                    color: '#64748B',
+                                    maxRotation: 0,
+                                    autoSkip: true,
+                                    maxTicksLimit: 7
+                                  }
+                                },
+                                y: {
+                                  beginAtZero: true,
+                                  grid: {
+                                    color: '#F1F5F9',
+                                    drawBorder: false
+                                  },
+                                  ticks: {
+                                    font: { size: 10 },
+                                    color: '#94A3B8',
+                                    callback: function (val) {
+                                      if (val >= 1000) return 'R$ ' + (val / 1000).toFixed(1) + 'k';
+                                      return 'R$ ' + val;
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          });
+                        }
+
+                        function renderizarTopMaisVendidos(vendas, produtos) {
+                          const container = document.getElementById('listaMaisVendidos');
+                          if (!container) return;
+                          container.innerHTML = '';
+
+                          const prodMap = {};
+                          (produtos || []).forEach(p => {
+                            if (p.id) prodMap[String(p.id).trim()] = p;
+                            if (p.nome) prodMap[String(p.nome).toLowerCase().trim()] = p;
+                          });
+
+                          const agregados = {};
+
+                          (vendas || []).forEach(v => {
+                            if (v.status === 'Cancelada') return;
+                            (v.itens || []).forEach(it => {
+                              const chave = (it.produtoId || it.id || it.nome || 'desconhecido').toString().trim();
+                              if (!agregados[chave]) {
+                                const prodRef = prodMap[String(it.produtoId || it.id || '').trim()] || prodMap[String(it.nome || '').toLowerCase().trim()] || {};
+                                agregados[chave] = {
+                                  id: chave,
+                                  nome: it.nome || prodRef.nome || 'Produto Sem Nome',
+                                  variacao: it.variacao || prodRef.variacao || '',
+                                  categoria: prodRef.categoria || 'Geral',
+                                  fotoUrl: prodRef.fotoUrl || '',
+                                  qtd: 0,
+                                  total: 0
+                                };
+                              }
+                              const qtdItem = Number(it.quantidade) || 1;
+                              const subItem = Number(it.subtotal) || (qtdItem * (Number(it.precoVendaUnitario) || 0));
+                              agregados[chave].qtd += qtdItem;
+                              agregados[chave].total += subItem;
+                            });
+                          });
+
+                          const ranking = Object.values(agregados).sort((a, b) => b.qtd - a.qtd);
+
+                          const badgeQtd = document.getElementById('qtdMaisVendidosBadge');
+                          if (badgeQtd) {
+                            badgeQtd.textContent = `${ranking.length} produto(s)`;
+                          }
+
+                          if (ranking.length === 0) {
+                            container.innerHTML = `
+          <div class="h-full min-h-[180px] flex flex-col items-center justify-center text-center p-4 text-slate-400">
+            <div class="w-12 h-12 rounded-2xl bg-slate-50 flex items-center justify-center mb-2 text-slate-300">
+              <i data-lucide="shopping-bag" class="w-6 h-6"></i>
+            </div>
+            <p class="text-xs font-bold text-slate-600">Nenhum produto vendido ainda</p>
+            <p class="text-[11px] text-slate-400 max-w-xs mt-1">Conforme você realizar vendas no PDV ou pela Loja Online, o ranking dos mais vendidos aparecerá aqui.</p>
+          </div>
+        `;
                             lucide.createIcons();
                             return;
                           }
@@ -9310,7 +9382,80 @@
                           });
                         }
 
-                        function finalizarVendaPdv() {
+                        async function salvarComoPedido(tipoStatus = 'Orçamento') {
+                          if (!ESTADO.carrinhoPdv || ESTADO.carrinhoPdv.length === 0) {
+                            Swal.fire('Carrinho Vazio', 'Adicione produtos ao carrinho para salvar um orçamento.', 'warning');
+                            return;
+                          }
+                          const loja = getLojaAtiva();
+                          const cliId = document.getElementById('selectClientePdv')?.value || '';
+                          const cli = (loja.clientes || []).find(c => c.id === cliId);
+
+                          const subtotalCheio = ESTADO.carrinhoPdv.reduce((a, b) => a + (b.subtotalCheio || ((b.precoCheioUnitario || b.precoOriginal || b.precoVendaUnitario) * b.quantidade)), 0);
+                          const descontoItens = ESTADO.carrinhoPdv.reduce((a, b) => a + (b.descontoTotal !== undefined ? b.descontoTotal : ((b.descontoUnitario || 0) * b.quantidade)), 0);
+                          const descManual = parseFloat(document.getElementById('inputDescontoPdv')?.value) || 0;
+                          const descontoTotal = descontoItens + descManual;
+                          const totalFinal = Math.max(0, subtotalCheio - descontoTotal);
+                          const aPrazo = (ESTADO.condicaoPagamentoPdv === 'A Prazo');
+                          const parc = aPrazo ? (parseInt(document.getElementById('selectQtdParcelas')?.value) || 1) : 1;
+                          const dataVenc = aPrazo ? (document.getElementById('pdvDataVencimento')?.value || '') : '';
+
+                          const novoPedido = {
+                            id: 'ORC-' + Date.now().toString().slice(-6),
+                            tipo: 'PEDIDO',
+                            origem: 'Balcao',
+                            clienteId: cliId || '',
+                            clienteNome: cli ? cli.nome : 'Cliente Balcão',
+                            clienteTelefone: cli ? (cli.telefone || '') : '',
+                            totalBruto: subtotalCheio,
+                            taxaEntrega: 0,
+                            desconto: descontoTotal,
+                            descontoManual: descManual,
+                            descontoItens: descontoItens,
+                            totalLiquido: totalFinal,
+                            lucroTotal: ESTADO.carrinhoPdv.reduce((a, b) => a + (b.lucroItem || 0), 0) - descManual,
+                            formaPagamento: ESTADO.formaPagamentoPdv,
+                            condicaoPagamento: ESTADO.condicaoPagamentoPdv,
+                            parcelas: parc,
+                            valorParcela: totalFinal / parc,
+                            statusFinanceiro: 'Pendente',
+                            valorPago: 0,
+                            saldoDevedor: totalFinal,
+                            dataVencimento: dataVenc,
+                            status: tipoStatus || 'Orçamento',
+                            estoqueBaixado: false,
+                            dataHora: new Date().toISOString(),
+                            itens: [...ESTADO.carrinhoPdv]
+                          };
+
+                          try {
+                            await DatabaseAdapter.registrarVenda(loja.id, novoPedido);
+                          } catch (err) {
+                            Swal.fire('Erro ao Salvar Orçamento', err?.message || 'Não foi possível registrar no Supabase. Verifique sua sessão.', 'error');
+                            return;
+                          }
+
+                          const db = getDB();
+                          const idx = db.lojas.findIndex(l => l.id === loja.id);
+                          if (idx >= 0) {
+                            if (!db.lojas[idx].vendas) db.lojas[idx].vendas = [];
+                            db.lojas[idx].vendas.unshift(novoPedido);
+                            saveDB(db);
+                          }
+
+                          limparCarrinho();
+                          definirCondicaoPagamento('A Vista');
+                          renderizarPdv();
+                          Swal.fire({
+                            icon: 'success',
+                            title: 'Orçamento Salvo!',
+                            html: `Orçamento <b>#${escapeHtml(novoPedido.id)}</b> salvo na aba <b>Pedidos</b> sem abater o estoque.<br>Total: <b>${formatarMoeda(totalFinal)}</b>`,
+                            timer: 2400,
+                            showConfirmButton: false
+                          });
+                        }
+
+                        async function finalizarVendaPdv() {
                           if (ESTADO.carrinhoPdv.length === 0) {
                             Swal.fire('Carrinho Vazio', 'Adicione produtos.', 'warning');
                             return;
@@ -9334,6 +9479,7 @@
                             origem: 'Balcao',
                             clienteId: cliId || '',
                             clienteNome: cli ? cli.nome : 'Cliente Balcão',
+                            clienteTelefone: cli ? (cli.telefone || '') : '',
                             totalBruto: subtotalCheio,
                             taxaEntrega: 0,
                             desconto: descontoTotal,
@@ -9350,13 +9496,21 @@
                             saldoDevedor: aPrazo ? totalFinal : 0,
                             dataVencimento: dataVenc,
                             status: 'Finalizado',
+                            estoqueBaixado: true,
                             dataHora: new Date().toISOString(),
                             itens: [...ESTADO.carrinhoPdv]
                           };
 
+                          try {
+                            await DatabaseAdapter.registrarVenda(loja.id, novaVenda);
+                          } catch (err) {
+                            Swal.fire('Erro ao Registrar Venda', err?.message || 'Não foi possível concluir a venda no Supabase. Verifique sua conexão/sessão.', 'error');
+                            return;
+                          }
+
                           ESTADO.carrinhoPdv.forEach(it => {
                             const prod = loja.produtos.find(p => p.id === it.produtoId);
-                            if (prod && prod.tipoItem !== 'servico') {
+                            if (prod && prod.tipoItem !== 'SERVICO' && prod.tipoItem !== 'servico') {
                               prod.estoqueAtual = Math.max(0, (Number(prod.estoqueAtual) || 0) - it.quantidade);
                             }
                           });
@@ -9369,8 +9523,6 @@
                             db.lojas[idx].produtos = loja.produtos;
                             saveDB(db);
                           }
-
-                          DatabaseAdapter.registrarVenda(loja.id, novaVenda).catch(e => console.warn('Erro ao salvar venda:', e));
 
                           // Disparo automático e não-bloqueante no Telegram do Lojista
                           try {
@@ -9387,6 +9539,63 @@
                             title: 'Venda Concluída!',
                             html: `Preço Final: <b>${formatarMoeda(totalFinal)}</b><br>${descontoTotal > 0 ? `<span class="text-xs text-emerald-600 font-bold">Desconto Concedido: -${formatarMoeda(descontoTotal)}</span><br>` : ''}${aPrazo ? 'Lançado em Contas a Receber (' + parc + 'x)' : 'Pago à Vista'}`
                           });
+                        }
+
+                        function iniciarScannerCamera(target = 'pdv') {
+                          ESTADO.scannerTarget = target;
+                          const modal = document.getElementById('modalScanner');
+                          if (!modal) return;
+                          modal.classList.remove('hidden');
+                          modal.classList.add('flex');
+
+                          if (typeof Html5Qrcode === 'undefined') {
+                            Swal.fire('Scanner Indisponível', 'Biblioteca de câmera não carregada neste navegador.', 'warning');
+                            pararScannerCamera();
+                            return;
+                          }
+
+                          try {
+                            if (ESTADO.html5QrCode) {
+                              try { ESTADO.html5QrCode.stop().catch(() => { }); } catch (eS) { }
+                            }
+                            const html5Qr = new Html5Qrcode('readerCamera');
+                            ESTADO.html5QrCode = html5Qr;
+                            html5Qr.start(
+                              { facingMode: 'environment' },
+                              { fps: 10, qrbox: { width: 220, height: 140 } },
+                              (decodedText) => {
+                                pararScannerCamera();
+                                const busca = document.getElementById('buscaPdv');
+                                if (busca) {
+                                  busca.value = decodedText;
+                                  filtrarPdv();
+                                }
+                              },
+                              () => { }
+                            ).catch(errCam => {
+                              console.warn('Câmera indisponível:', errCam);
+                              pararScannerCamera();
+                              Swal.fire('Câmera Indisponível', 'Permita o acesso à câmera ou digite o código/nome na busca.', 'info');
+                            });
+                          } catch (err) {
+                            pararScannerCamera();
+                          }
+                        }
+
+                        function pararScannerCamera() {
+                          const modal = document.getElementById('modalScanner');
+                          if (modal) {
+                            modal.classList.add('hidden');
+                            modal.classList.remove('flex');
+                          }
+                          if (ESTADO.html5QrCode) {
+                            try {
+                              ESTADO.html5QrCode.stop().then(() => {
+                                try { ESTADO.html5QrCode.clear(); } catch (eC) { }
+                              }).catch(() => { });
+                            } catch (e) { }
+                            ESTADO.html5QrCode = null;
+                          }
                         }
 
                         // =========================================================================
@@ -9598,7 +9807,6 @@
                             }
 
                             tr.innerHTML = `
-          <td class="py-2.5 px-3 font-mono font-bold ${isCancelada ? 'text-slate-400 line-through' : 'text-slate-800'}">
           <td class="py-2.5 px-3 font-mono font-bold whitespace-nowrap ${isCancelada ? 'text-slate-400 line-through' : 'text-slate-800'}">
             <button onclick="abrirModalDetalhesVenda('${escapeHtml(v.id)}')" title="Clique para ver os itens e detalhes" class="text-blue-600 hover:underline font-mono font-bold inline-flex items-center space-x-1 cursor-pointer">
               <span>${escapeHtml(v.id)}</span>
@@ -9608,9 +9816,6 @@
             ${infoVencimentoHtml}
           </td>
           <td class="py-2.5 px-3">${infoClienteHtml}</td>
-          <td class="py-2.5 px-3"><span class="bg-slate-100 text-[10px] font-bold px-2 py-0.5 rounded-full">${escapeHtml(v.origem || 'Balcao')}</span></td>
-          <td class="py-2.5 px-3 text-slate-500">${escapeHtml(v.formaPagamento || 'Pix')} (${escapeHtml(v.condicaoPagamento || 'A Vista')}${v.parcelas > 1 ? ' ' + v.parcelas + 'x' : ''})</td>
-          <td class="py-2.5 px-3 font-bold ${isCancelada ? 'text-slate-400 line-through' : 'text-slate-900'}">
           <td class="py-2.5 px-3 whitespace-nowrap"><span class="bg-slate-100 text-[10px] font-bold px-2 py-0.5 rounded-full">${escapeHtml(v.origem || 'Balcao')}</span></td>
           <td class="py-2.5 px-3 text-slate-500 whitespace-nowrap">${escapeHtml(v.formaPagamento || 'Pix')} (${escapeHtml(v.condicaoPagamento || 'A Vista')}${v.parcelas > 1 ? ' ' + v.parcelas + 'x' : ''})</td>
           <td class="py-2.5 px-3 font-bold text-right whitespace-nowrap ${isCancelada ? 'text-slate-400 line-through' : 'text-slate-900'}">
@@ -9624,9 +9829,6 @@
               <span class="font-bold text-slate-900">${formatarMoeda(v.totalLiquido)}</span>
             `}
           </td>
-          <td class="py-2.5 px-3 font-black ${isCancelada ? 'text-slate-400' : 'text-rose-600'}">${formatarMoeda(v.saldoDevedor || 0)}</td>
-          <td class="py-2.5 px-3">${statusBadge}</td>
-          <td class="py-2.5 px-3 text-right">${acoesHtml}</td>
           <td class="py-2.5 px-3 font-black text-right whitespace-nowrap ${isCancelada ? 'text-slate-400' : 'text-rose-600'}">${formatarMoeda(v.saldoDevedor || 0)}</td>
           <td class="py-2.5 px-3 text-center whitespace-nowrap">${statusBadge}</td>
           <td class="py-2.5 px-3 text-right whitespace-nowrap">${acoesHtml}</td>
@@ -10066,13 +10268,21 @@
                           if (v) document.getElementById('inputValorBaixa').value = v.saldoDevedor.toFixed(2);
                         }
 
-                        function confirmarBaixaPagamento() {
+                        async function confirmarBaixaPagamento() {
                           const vId = document.getElementById('baixaVendaId').value;
                           const valor = parseFloat(document.getElementById('inputValorBaixa').value) || 0;
                           const loja = getLojaAtiva();
                           const v = (loja.vendas || []).find(item => item.id === vId);
 
                           if (valor <= 0 || !v) return;
+
+                          try {
+                            await DatabaseAdapter.registrarRecebimento(loja.id, vId, valor, document.getElementById('selectMeioBaixa').value);
+                          } catch (e) {
+                            Swal.fire('Erro ao Registrar Recebimento', e?.message || 'Falha ao atualizar no servidor. Verifique sua sessão.', 'error');
+                            return;
+                          }
+
                           v.valorPago = (v.valorPago || 0) + valor;
                           v.saldoDevedor = Math.max(0, v.totalLiquido - v.valorPago);
                           v.statusFinanceiro = v.saldoDevedor <= 0.01 ? 'Pago' : 'Parcial';
@@ -10103,8 +10313,6 @@
                             db.lojas[idx].produtos = loja.produtos;
                             saveDB(db);
                           }
-
-                          DatabaseAdapter.registrarRecebimento(loja.id, vId, valor, document.getElementById('selectMeioBaixa').value).catch(e => console.warn(e));
 
                           fecharModalBaixa();
                           renderizarCobranca();
@@ -10217,7 +10425,7 @@
                           });
                         }
 
-                        function executarCancelamentoVenda(vOuId, motivo = 'Cancelamento efetuado pelo lojista') {
+                        async function executarCancelamentoVenda(vOuId, motivo = 'Cancelamento efetuado pelo lojista') {
                           const vId = (typeof vOuId === 'object' && vOuId !== null) ? vOuId.id : vOuId;
                           const db = getDB();
                           const target = (ESTADO.lojaAtivaId || '').toLowerCase().trim();
@@ -10232,6 +10440,14 @@
                           const v = loja.vendas.find(item => item.id === vId);
                           if (!v) {
                             Swal.fire('Erro', 'Venda não localizada para cancelamento.', 'error');
+                            return;
+                          }
+
+                          // Sincroniza cancelamento com estorno atômico no Supabase
+                          try {
+                            await DatabaseAdapter.cancelarVenda(loja.id, v.id, motivo);
+                          } catch (err) {
+                            Swal.fire('Erro ao Cancelar Venda', err?.message || 'Não foi possível cancelar no Supabase. Verifique sua sessão.', 'error');
                             return;
                           }
 
@@ -10256,9 +10472,6 @@
 
                           // 3. Persiste na base local
                           saveDB(db);
-
-                          // 4. Sincroniza cancelamento (Supabase com estorno atômico)
-                          DatabaseAdapter.cancelarVenda(loja.id, v.id, motivo).catch(err => console.warn('Erro ao sincronizar cancelamento:', err));
 
                           // 4.1 Notificação no Telegram do Lojista
                           try {
@@ -10407,10 +10620,17 @@
                           lucide.createIcons();
                         }
 
-                        function aprovarPedidoOnline(pId) {
+                        async function aprovarPedidoOnline(pId) {
                           const loja = getLojaAtiva();
                           const p = (loja.vendas || []).find(item => item.id === pId);
                           if (!p) return;
+
+                          try {
+                            await DatabaseAdapter.atualizarStatusPedido(loja.id, pId, 'Finalizado', p.itens);
+                          } catch (e) {
+                            Swal.fire('Erro ao Aprovar Pedido', e?.message || 'Não foi possível aprovar o pedido no Supabase. Verifique sua sessão.', 'error');
+                            return;
+                          }
 
                           if (!p.estoqueBaixado) {
                             (p.itens || []).forEach(it => {
@@ -10432,8 +10652,6 @@
                             db.lojas[idx].produtos = loja.produtos;
                             saveDB(db);
                           }
-
-                          DatabaseAdapter.atualizarStatusPedido(loja.id, pId, 'Finalizado').catch(e => console.warn(e));
 
                           renderizarPedidos();
                           renderizarDashboard();
@@ -10781,7 +10999,9 @@
                               novo.fotoUrl = resp.fotoUrl;
                             }
                           } catch (errUp) {
-                            console.warn('Erro ao salvar produto em nuvem, salvando localmente:', errUp);
+                            esconderCarregandoBanco();
+                            Swal.fire('Erro ao Salvar Produto', errUp?.message || 'Não foi possível gravar o produto no Supabase. Verifique sua sessão e tente novamente.', 'error');
+                            return;
                           } finally {
                             esconderCarregandoBanco();
                           }
@@ -10894,6 +11114,13 @@
 
                           if (!confirmacao.isConfirmed) return;
 
+                          try {
+                            await DatabaseAdapter.excluirProduto(loja.id, id);
+                          } catch (e) {
+                            Swal.fire('Erro ao Excluir Produto', e?.message || 'Não foi possível remover o produto no Supabase.', 'error');
+                            return;
+                          }
+
                           const db = getDB();
                           const lIdx = db.lojas.findIndex(l => l.id === loja.id);
                           if (lIdx >= 0) {
@@ -10901,7 +11128,6 @@
                             saveDB(db);
                             renderizarProdutosEstoque();
 
-                            DatabaseAdapter.excluirProduto(loja.id, id).catch(e => console.warn(e));
                             Swal.fire({
                               icon: 'success',
                               title: 'Produto Excluído',
@@ -11043,18 +11269,27 @@
                           document.getElementById('modalCliente').classList.remove('flex');
                         }
 
-                        function salvarClienteSubmit(e) {
+                        async function salvarClienteSubmit(e) {
                           e.preventDefault();
                           const loja = getLojaAtiva();
                           const cliIdExistente = (document.getElementById('cliId').value || '').trim();
                           const id = cliIdExistente || ('CLI-' + Date.now().toString().slice(-4));
+                          const prefTexto = document.getElementById('cliHistoricoPreferencias')?.value.trim() || '';
                           const dadosCliente = {
                             id: id,
                             nome: document.getElementById('cliNome').value.trim(),
                             telefone: document.getElementById('cliTelefone').value.trim(),
                             endereco: document.getElementById('cliEndereco').value.trim(),
-                            historicoPreferencias: document.getElementById('cliHistoricoPreferencias')?.value.trim() || ''
+                            observacoes: prefTexto,
+                            historicoPreferencias: prefTexto
                           };
+
+                          try {
+                            await DatabaseAdapter.salvarCliente(loja.id, dadosCliente);
+                          } catch (err) {
+                            Swal.fire('Erro ao Salvar Cliente', err?.message || 'Não foi possível gravar o cliente no Supabase. Verifique sua sessão.', 'error');
+                            return;
+                          }
 
                           const db = getDB();
                           const lIdx = db.lojas.findIndex(l => l.id === loja.id);
@@ -11068,8 +11303,6 @@
                             }
                             saveDB(db);
                           }
-
-                          DatabaseAdapter.salvarCliente(loja.id, dadosCliente).catch(err => console.warn(err));
 
                           fecharModalCliente();
                           renderizarClientes();
@@ -11112,8 +11345,14 @@
                             confirmButtonText: 'Sim, excluir dados',
                             cancelButtonText: 'Cancelar',
                             reverseButtons: true
-                          }).then((result) => {
+                          }).then(async (result) => {
                             if (result.isConfirmed) {
+                              try {
+                                await DatabaseAdapter.excluirCliente(loja.id, id);
+                              } catch (e) {
+                                Swal.fire('Erro ao Excluir Cliente', e?.message || 'Não foi possível excluir o cliente no Supabase.', 'error');
+                                return;
+                              }
                               const db = getDB();
                               const lIdx = db.lojas.findIndex(l => l.id === loja.id);
                               if (lIdx >= 0) {
@@ -11122,7 +11361,6 @@
                                 renderizarClientes();
                                 renderizarPdv();
 
-                                DatabaseAdapter.excluirCliente(loja.id, id).catch(e => console.warn(e));
                                 Swal.fire('Dados Excluídos!', 'O cadastro do cliente foi removido.', 'success');
                               }
                             }
@@ -11456,6 +11694,19 @@
 
                           const atualizarContato = document.getElementById('checkAtualizarDadosContatoVenda')?.checked ?? true;
 
+                          try {
+                            await DatabaseAdapter.atribuirClienteVenda(
+                              loja.id,
+                              vId,
+                              cliente.id,
+                              atualizarContato ? cliente.nome : null,
+                              atualizarContato ? cliente.telefone : null
+                            );
+                          } catch (err) {
+                            Swal.fire('Erro ao Atribuir Cliente', err?.message || 'Não foi possível atualizar o vínculo no Supabase. Verifique sua sessão.', 'error');
+                            return;
+                          }
+
                           // Atualiza imediatamente na loja em memória
                           const vNaLoja = (loja.vendas || []).find(v => v.id === vId);
                           if (vNaLoja) {
@@ -11480,18 +11731,6 @@
                               }
                               saveDB(db);
                             }
-                          }
-
-                          try {
-                            await DatabaseAdapter.atribuirClienteVenda(
-                              loja.id,
-                              vId,
-                              cliente.id,
-                              atualizarContato ? cliente.nome : null,
-                              atualizarContato ? cliente.telefone : null
-                            );
-                          } catch (err) {
-                            console.warn('Erro ao atualizar vínculo no Supabase:', err);
                           }
 
                           fecharModalAtribuirCliente();
@@ -11608,7 +11847,10 @@
           </td>
           <td class="py-2.5 px-3 font-extrabold text-rose-600 font-mono">${formatarMoeda(d.valor || 0)}</td>
           <td class="py-2.5 px-3 text-slate-500 text-xs">${escapeHtml(d.observacoes || '-')}</td>
-          <td class="py-2.5 px-3 text-right">
+          <td class="py-2.5 px-3 text-right space-x-2">
+            <button onclick="editarDespesa('${d.id}')" class="text-xs text-blue-600 hover:text-blue-800 font-bold hover:underline cursor-pointer">
+              Editar
+            </button>
             <button onclick="excluirDespesa('${d.id}')" class="text-xs text-rose-500 hover:text-rose-700 font-bold hover:underline cursor-pointer">
               Excluir
             </button>
@@ -11621,8 +11863,33 @@
 
                         function abrirModalDespesa() {
                           document.getElementById('formDespesa').reset();
+                          const inpId = document.getElementById('despId');
+                          if (inpId) inpId.value = '';
+                          const tit = document.getElementById('tituloModalDespesa');
+                          if (tit) tit.textContent = 'Registrar Despesa Operacional';
                           const d = document.getElementById('despData');
                           if (d) d.value = extrairDataLocalIso(new Date());
+                          const m = document.getElementById('modalDespesa');
+                          if (m) {
+                            m.classList.remove('hidden');
+                            m.classList.add('flex');
+                          }
+                        }
+
+                        function editarDespesa(id) {
+                          const loja = getLojaAtiva();
+                          const d = (loja.despesas || []).find(item => item.id === id);
+                          if (!d) return;
+                          document.getElementById('formDespesa').reset();
+                          const inpId = document.getElementById('despId');
+                          if (inpId) inpId.value = d.id;
+                          const tit = document.getElementById('tituloModalDespesa');
+                          if (tit) tit.textContent = 'Editar Despesa Operacional';
+                          document.getElementById('despDescricao').value = d.descricao || '';
+                          document.getElementById('despCategoria').value = d.categoria || 'Outros';
+                          document.getElementById('despValor').value = Number(d.valor) || '';
+                          document.getElementById('despData').value = d.data || extrairDataLocalIso(new Date());
+                          document.getElementById('despObservacoes').value = d.observacoes || '';
                           const m = document.getElementById('modalDespesa');
                           if (m) {
                             m.classList.remove('hidden');
@@ -11638,9 +11905,10 @@
                           }
                         }
 
-                        function salvarDespesaSubmit(e) {
+                        async function salvarDespesaSubmit(e) {
                           e.preventDefault();
                           const loja = getLojaAtiva();
+                          const despIdExistente = (document.getElementById('despId')?.value || '').trim();
                           const desc = document.getElementById('despDescricao').value.trim();
                           const cat = document.getElementById('despCategoria').value;
                           const valor = parseFloat(document.getElementById('despValor').value) || 0;
@@ -11653,7 +11921,7 @@
                           }
 
                           const novaDespesa = {
-                            id: 'DSP-' + Date.now().toString().slice(-6),
+                            id: despIdExistente || ('DSP-' + Date.now().toString().slice(-6)),
                             descricao: desc,
                             categoria: cat,
                             valor: valor,
@@ -11661,15 +11929,25 @@
                             observacoes: obs
                           };
 
+                          try {
+                            await DatabaseAdapter.salvarDespesa(loja.id, novaDespesa);
+                          } catch (err) {
+                            Swal.fire('Erro ao Salvar Despesa', err?.message || 'Não foi possível salvar a despesa no Supabase. Verifique sua sessão.', 'error');
+                            return;
+                          }
+
                           const db = getDB();
                           const lIdx = db.lojas.findIndex(l => l.id === loja.id);
                           if (lIdx >= 0) {
                             if (!db.lojas[lIdx].despesas) db.lojas[lIdx].despesas = [];
-                            db.lojas[lIdx].despesas.unshift(novaDespesa);
+                            const idxExist = db.lojas[lIdx].despesas.findIndex(d => d.id === novaDespesa.id);
+                            if (idxExist >= 0) {
+                              db.lojas[lIdx].despesas[idxExist] = novaDespesa;
+                            } else {
+                              db.lojas[lIdx].despesas.unshift(novaDespesa);
+                            }
                             saveDB(db);
                           }
-
-                          DatabaseAdapter.salvarDespesa(loja.id, novaDespesa).catch(err => console.warn(err));
 
                           fecharModalDespesa();
                           renderizarDespesas();
@@ -11679,7 +11957,7 @@
                             toast: true,
                             position: 'top-end',
                             icon: 'success',
-                            title: 'Despesa registrada com sucesso!',
+                            title: despIdExistente ? 'Despesa atualizada com sucesso!' : 'Despesa registrada com sucesso!',
                             showConfirmButton: false,
                             timer: 1800
                           });
@@ -11702,14 +11980,19 @@
 
                           if (!confirm.isConfirmed) return;
 
+                          try {
+                            await DatabaseAdapter.excluirDespesa(loja.id, id);
+                          } catch (err) {
+                            Swal.fire('Erro ao Excluir Despesa', err?.message || 'Não foi possível excluir a despesa no Supabase.', 'error');
+                            return;
+                          }
+
                           const db = getDB();
                           const lIdx = db.lojas.findIndex(l => l.id === loja.id);
                           if (lIdx >= 0 && db.lojas[lIdx].despesas) {
                             db.lojas[lIdx].despesas = db.lojas[lIdx].despesas.filter(item => item.id !== id);
                             saveDB(db);
                           }
-
-                          DatabaseAdapter.excluirDespesa(loja.id, id).catch(err => console.warn(err));
 
                           renderizarDespesas();
                           renderizarDashboard();
